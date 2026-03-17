@@ -1,5 +1,4 @@
 from dotenv import load_dotenv
-import os
 from langchain_core.prompts import PromptTemplate
 from langchain_ollama import ChatOllama
 load_dotenv()
@@ -19,7 +18,7 @@ def main():
     Under Modi's tenure, India has experienced democratic backsliding, or the weakening of democratic institutions, individual rights, and freedom of expression.[f][13][14] As prime minister, he has received consistently high approval ratings.[15][16][17] Modi has been described as engineering a political realignment towards right-wing politics. He remains a controversial figure domestically and internationally, over his Hindu nationalist beliefs and handling of the Gujarat riots, which have been cited as evidence of a majoritarian and exclusionary social agenda.[g]
     """
     summary_template = """
-    given the info {information} about a persion, I want you to create:
+    Given the information {information} about a person, I want you to create:
     1. A short summary
     2. Two interesting facts about them
     """
